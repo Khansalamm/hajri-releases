@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/hajri-releases/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="hajriapp">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>HAJRI APP</title>
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#121614" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FAF6EE" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<style>html,body{background:#FAF6EE}@media (prefers-color-scheme: dark){html,body{background:#121614}}</style>
+</head>
+<body><style>#boot{pointer-events:none;position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#FAF6EE;color:#1B2B24;font-family:system-ui,sans-serif}@media (prefers-color-scheme: dark){#boot{background:#121614;color:#EDE8DC}}#boot .b{width:84px;height:84px;border-radius:20px;background:#1F5C46;color:#fff;font-size:52px;font-weight:700;display:flex;align-items:center;justify-content:center}#boot .t{margin-top:18px;font-size:20px;letter-spacing:3px;font-weight:600}#boot .s{margin-top:22px;width:30px;height:30px;border:3px solid #8884;border-top-color:#E59A1F;border-radius:50%;animation:bs 0.9s linear infinite}@keyframes bs{to{transform:rotate(360deg)}}</style><div id="boot"><div class="b">H</div><div class="t">HAJRI APP</div><div class="s"></div></div><script>(function(){var done=false;function hide(){if(done)return;done=true;var b=document.getElementById("boot");if(b)b.remove();}window.addEventListener("flutter-first-frame",function(){setTimeout(hide,150);});var n=0;var i=setInterval(function(){n++;var r=document.querySelector("flutter-view,flt-glass-pane,flt-scene-host,flt-semantics-placeholder");if(r){clearInterval(i);setTimeout(hide,1200);}else if(n>50){clearInterval(i);hide();}},200);})();</script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
